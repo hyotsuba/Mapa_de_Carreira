@@ -1,0 +1,292 @@
+:root {
+  --bs-primary: #0b2d57;
+  --bs-primary-rgb: 11, 45, 87;
+  --bs-secondary: #243b53;
+  --bs-secondary-rgb: 36, 59, 83;
+  --henry-navy: #06182f;
+  --henry-blue: #0b2d57;
+  --henry-blue-2: #123f75;
+  --henry-accent: #4f8cff;
+  --henry-ice: #eef5ff;
+  --henry-text: #24364b;
+  --henry-muted: #62748a;
+  --henry-border: #d8e6f7;
+}
+
+html {
+  scroll-padding-top: 24px;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(79, 140, 255, 0.18), transparent 32rem),
+    linear-gradient(180deg, #f4f8ff 0%, #eef3fb 55%, #e8eff9 100%);
+  color: var(--henry-text);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(11, 45, 87, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 45, 87, 0.035) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+a {
+  color: var(--henry-blue-2);
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--henry-accent);
+}
+
+.resume-wrapper {
+  padding-top: 34px;
+}
+
+.resume-wrapper-inner {
+  max-width: 1040px;
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.resume-header {
+  min-height: 220px;
+  height: auto;
+  background: transparent;
+}
+
+.resume-header .resume-wrapper-inner {
+  background:
+    linear-gradient(135deg, rgba(6, 24, 47, 0.98), rgba(11, 45, 87, 0.97) 55%, rgba(18, 63, 117, 0.96)),
+    radial-gradient(circle at 85% 15%, rgba(79, 140, 255, 0.28), transparent 20rem);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0 0 24px 24px;
+}
+
+.resume-header .picture {
+  width: 250px;
+  height: 330px;
+  object-fit: cover;
+  background: var(--henry-navy);
+}
+
+.resume-header .name {
+  font-size: clamp(2rem, 4vw, 2.55rem);
+  letter-spacing: 0.14rem;
+  line-height: 1.08;
+}
+
+.resume-header .title {
+  color: #d8e8ff;
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  font-weight: 400;
+}
+
+.resume-header a,
+.resume-header .text-link {
+  color: #eaf3ff;
+  text-decoration: none;
+}
+
+.resume-header a:hover,
+.resume-header a:focus-visible {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+#contact-list .text-link,
+.header-link-grid .text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.15rem;
+  padding: 0.42rem 0.72rem;
+  border: 1px solid rgba(216, 232, 255, 0.26);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  transition: transform 160ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+
+#contact-list .text-link:hover,
+#contact-list .text-link:focus-visible,
+.header-link-grid .text-link:hover,
+.header-link-grid .text-link:focus-visible {
+  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.17);
+  border-color: rgba(255, 255, 255, 0.52);
+}
+
+.header-link-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  justify-content: flex-start;
+  margin: 0;
+}
+
+.header-link-grid li,
+#contact-list li {
+  margin-bottom: 0.55rem !important;
+}
+
+.resume-body {
+  position: relative;
+  background: rgba(255, 255, 255, 0.96);
+}
+
+.resume-section {
+  scroll-margin-top: 20px;
+}
+
+.resume-section-title {
+  color: var(--henry-blue);
+  letter-spacing: 0.08rem;
+}
+
+.resume-section-title::after {
+  height: 2px;
+  background: linear-gradient(90deg, var(--henry-blue), var(--henry-accent), rgba(79, 140, 255, 0));
+}
+
+.resume-section-content {
+  color: var(--henry-muted);
+}
+
+.resume-position-title,
+.resume-skills-cat,
+.resume-skill-name,
+.resume-degree,
+.resume-lang-name {
+  color: var(--henry-text);
+}
+
+.resume-timeline::before {
+  background: linear-gradient(180deg, var(--henry-blue), var(--henry-accent));
+  opacity: 0.62;
+}
+
+.resume-timeline-item::before {
+  border-color: var(--henry-accent);
+  box-shadow: 0 0 0 5px rgba(79, 140, 255, 0.13);
+}
+
+.resume-timeline-item-desc-heading {
+  color: var(--henry-blue);
+}
+
+.project-card,
+.course-item,
+.resume-degree {
+  padding: 1rem;
+  border: 1px solid var(--henry-border);
+  border-radius: 16px;
+  background: linear-gradient(180deg, #ffffff, #f8fbff);
+  box-shadow: 0 10px 28px rgba(6, 24, 47, 0.06);
+}
+
+.badge.bg-secondary,
+.badge-light {
+  color: var(--henry-blue) !important;
+  background: #eaf3ff !important;
+  border: 1px solid #cfe2ff;
+  font-weight: 600;
+}
+
+.progress {
+  height: 0.68rem;
+  background: #e6eef8;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.theme-progress-bar-dark {
+  background: linear-gradient(90deg, var(--henry-blue), var(--henry-accent));
+  border-radius: 999px;
+}
+
+.btn {
+  border-radius: 999px;
+  font-weight: 700;
+  letter-spacing: 0.01rem;
+  margin: 0;
+}
+
+.btn-primary,
+.btn-primary.bg-primary {
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--henry-blue), var(--henry-blue-2)) !important;
+  border-color: var(--henry-blue) !important;
+  box-shadow: 0 10px 22px rgba(11, 45, 87, 0.18);
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible,
+.btn-outline-primary:hover,
+.btn-outline-primary:focus-visible {
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--henry-blue-2), var(--henry-accent)) !important;
+  border-color: var(--henry-accent) !important;
+}
+
+.btn-outline-primary {
+  color: var(--henry-blue);
+  border-color: #b6d0ef;
+  background: #ffffff;
+}
+
+.profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.resume-degree-time {
+  color: #7b8da3;
+}
+
+@media (max-width: 991.98px) {
+  .resume-header .picture {
+    border-radius: 0;
+  }
+
+  .header-link-grid {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .resume-wrapper {
+    padding-top: 0;
+    padding-bottom: 32px;
+  }
+
+  .resume-wrapper-inner {
+    border-radius: 0;
+  }
+
+  .resume-header .resume-wrapper-inner {
+    border-radius: 0 0 20px 20px;
+  }
+
+  .resume-header .picture {
+    width: 132px;
+    height: 132px;
+    border-radius: 18px;
+    margin-top: 1.1rem;
+  }
+
+  .resume-body {
+    padding: 2rem !important;
+  }
+
+  .profile-actions .btn,
+  #cv-link {
+    width: 100%;
+    text-align: center;
+  }
+}

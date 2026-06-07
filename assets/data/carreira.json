@@ -1,0 +1,203 @@
+{
+  "seo": {
+    "title": "Henry Cardoso | Mapa de Carreira em Tecnologia",
+    "description": "Mapa de carreira de Henry Cardoso, com objetivo em Desenvolvimento Web Python, trilha de aprendizagem, cursos, projetos, habilidades e contatos profissionais.",
+    "author": "Henry Cardoso",
+    "canonicalUrl": "https://www.linkedin.com/in/henrycardoso/"
+  },
+  "profile": {
+    "name": "Henry Cardoso",
+    "headline": "Desenvolvedor Web Python | Estudante de Desenvolvimento de Sistemas",
+    "photo": "assets/images/profile.jpg",
+    "photoAlt": "Foto de perfil de Henry Cardoso",
+    "summary": "Sou estudante do Instituto PROA em Programação e Desenvolvimento de Sistemas, com objetivo de atuar como Desenvolvedor Web Python. Tenho conhecimentos em HTML, CSS, JavaScript, React.js, Python, Node.js, Pacote Office, Excel e ferramentas de UI/UX como Canva e Figma. Busco evoluir em desenvolvimento web, back-end e criação de soluções acessíveis, mantendo organização, proatividade e aprendizado contínuo.",
+    "cvUrl": "assets/docs/curriculo-henry-cardoso.pdf",
+    "actions": []
+  },
+  "contacts": [
+    {
+      "label": "henrycardoso.silva1@gmail.com",
+      "url": "mailto:henrycardoso.silva1@gmail.com"
+    },
+    {
+      "label": "linkedin.com/in/henrycardoso",
+      "url": "https://www.linkedin.com/in/henrycardoso/"
+    },
+    {
+      "label": "github.com/hyotsuba",
+      "url": "https://github.com/hyotsuba"
+    }
+  ],
+  "careerSteps": [
+    {
+      "title": "Base atual - Desenvolvimento Web Python",
+      "description": "Fortalecer a base técnica em programação, lógica, Python, HTML, CSS, JavaScript e React.js, conectando estudos, projetos e boas práticas de desenvolvimento.",
+      "softSkills": [
+        "Organização para estudar, praticar e revisar conteúdos com constância.",
+        "Proatividade para buscar soluções, tirar dúvidas e evoluir em projetos.",
+        "Responsabilidade com prazos, qualidade e aprendizado em equipe."
+      ],
+      "roadmap": [
+        "Python",
+        "HTML semântico",
+        "CSS responsivo",
+        "JavaScript",
+        "React.js",
+        "GitHub"
+      ]
+    },
+    {
+      "title": "Próximo passo - Desenvolvedor Web Júnior",
+      "description": "Atuar em projetos reais criando interfaces, consumindo APIs, organizando componentes e contribuindo com soluções acessíveis e funcionais.",
+      "softSkills": [
+        "Comunicação clara para explicar ideias, pedir feedback e registrar decisões.",
+        "Gestão de tempo para equilibrar estudos, entregas e prática constante.",
+        "Colaboração para trabalhar com pessoas de design, produto e tecnologia."
+      ],
+      "roadmap": [
+        "React.js",
+        "Node.js",
+        "APIs REST",
+        "Acessibilidade",
+        "Versionamento",
+        "Boas práticas"
+      ]
+    },
+    {
+      "title": "Evolução - Back-end, dados e integrações",
+      "description": "Aprofundar conhecimentos em back-end com Python e Node.js, criação de APIs, noções de banco de dados, autenticação e integração entre sistemas.",
+      "softSkills": [
+        "Pensamento analítico para entender problemas antes de codar.",
+        "Atenção a detalhes para escrever código legível, seguro e organizado.",
+        "Aprendizado contínuo para acompanhar ferramentas, padrões e tecnologias."
+      ],
+      "roadmap": [
+        "Python back-end",
+        "Node.js",
+        "Banco de dados",
+        "APIs",
+        "Testes",
+        "Documentação"
+      ]
+    },
+    {
+      "title": "Objetivo de longo prazo - Desenvolvedor Full Stack",
+      "description": "Unir conhecimentos de front-end, back-end, UI/UX e acessibilidade para participar da criação de produtos digitais completos e com impacto positivo.",
+      "softSkills": [
+        "Visão de produto para conectar necessidade do usuário, tecnologia e negócio.",
+        "Autonomia para propor melhorias e assumir responsabilidades com maturidade.",
+        "Mentalidade de crescimento para transformar projetos em experiência profissional."
+      ],
+      "roadmap": [
+        "Arquitetura web",
+        "Cloud básica",
+        "Segurança",
+        "UX/UI",
+        "Performance",
+        "Portfólio"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "DemoDay (2026) - Help2See",
+      "description": "Projeto voltado para gerar acessibilidade em sites de e-commerce para pessoas com deficiência visual, com um Leitor de Tela Universal em conformidade com a Lei Brasileira de Inclusão (13.146/2015).",
+      "tags": [
+        "Acessibilidade",
+        "E-commerce",
+        "IA",
+        "Inclusão digital"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "E.E. Wanda Bento Gonçalves",
+      "description": "Ensino Médio",
+      "period": "Concluído em 12/2024"
+    }
+  ],
+  "courses": [
+    {
+      "title": "Instituto PROA",
+      "description": "Proprofissão em Programação e Desenvolvimento de Sistemas - Conteúdo Técnico com Certificação Senac",
+      "period": "fev a jul / 2026",
+      "workload": "440h"
+    },
+    {
+      "title": "Fundação Bradesco",
+      "description": "Excel",
+      "period": "mar a jun / 2026",
+      "workload": "65h"
+    },
+    {
+      "title": "Instituto PROA",
+      "description": "Plataforma PROA Formação Profissionalizante",
+      "period": "set a nov / 2024",
+      "workload": "100h"
+    },
+    {
+      "title": "Santander Open Academy",
+      "description": "Introdução ao Python",
+      "period": "mar / 2024",
+      "workload": "8h"
+    }
+  ],
+  "skillGroups": [
+    {
+      "title": "Front-end",
+      "skills": [
+        {
+          "name": "HTML, CSS e JavaScript",
+          "level": 82
+        },
+        {
+          "name": "React.js",
+          "level": 68
+        }
+      ]
+    },
+    {
+      "title": "Back-end",
+      "skills": [
+        {
+          "name": "Python",
+          "level": 78
+        },
+        {
+          "name": "Node.js",
+          "level": 62
+        }
+      ]
+    },
+    {
+      "title": "Ferramentas e produtividade",
+      "skills": [
+        {
+          "name": "Excel, PowerPoint e Word",
+          "level": 82
+        },
+        {
+          "name": "Canva e Figma",
+          "level": 72
+        }
+      ]
+    }
+  ],
+  "otherSkills": [
+    "Proatividade",
+    "Organização",
+    "Gestão de tempo",
+    "Responsabilidade",
+    "Aprendizado contínuo",
+    "UI/UX"
+  ],
+  "languages": [
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Inglês"
+    }
+  ]
+}
